@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 400" role="img" aria-labelledby="title">
+<title id="title">Feasible production region and its highest-contribution point</title>
+<rect width="470" height="400" fill="white"/>
+<text x="55" y="42" font-family="sans-serif" font-size="20">Two-product production planning</text>
+<path d="M55 65 V350 H430" fill="none" stroke="#334155"/>
+<polygon points="55,350 334,350 241,164 179,102 55,102" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<circle cx="241" cy="164" r="6" fill="#9a3412"/>
+<text x="253" y="156" font-family="sans-serif" fill="#9a3412">Optimum (3, 3)</text>
+<text x="370" y="379" font-family="sans-serif">Product A</text>
+<text x="8" y="82" font-family="sans-serif">B</text>
+</svg>
