@@ -8,6 +8,8 @@ Selected learning projects in economics and operations research. These are portf
 | Income convergence in MATLAB | How does an OLS slope summarize the relationship between initial income and subsequent growth? | Run `income_convergence_demo` in MATLAB. |
 | Linear optimization visualizer | How do capacity constraints restrict feasible production, and which vertex maximizes contribution? | `python3 feasible_region.py` |
 | Macro cycle in Python | How do quarterly inflation measures differ, and how does unemployment move with the output gap in a synthetic example? | `python3 macro_cycle_demo.py` |
+| [Maximum flow in logistics](max-flow-logistics/) | Where does a distribution network bottleneck? | See project README. |
+| [NFL-style score analysis with pandas](nfl-score-analysis/) | How do data cleaning and ties affect descriptive score summaries? | See project README. |
 
 ## Reproducibility
 
