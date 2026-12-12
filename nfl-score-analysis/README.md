@@ -20,4 +20,4 @@ python3 score_analysis.py
 python3 -m unittest -v
 ```
 
-**Origin and contribution:** Maximilian Koch's Data Literacy exercise started with loading and previewing an NFL CSV. The cleaning logic, summary, synthetic example and tests are a new Codex-assisted portfolio extension, not an original course submission.
+**Background:** A Codex-assisted extension of Maximilian Koch’s Data Literacy CSV exercise, not the original submission.
