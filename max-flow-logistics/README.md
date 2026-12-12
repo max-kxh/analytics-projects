@@ -2,6 +2,8 @@
 
 How many pallets can a two-warehouse network deliver per hour, and does expanding one destination increase throughput?
 
+**[Watch the 90-second German demo (MP4)](max-flow-demo-de.mp4).** On-screen captions explain the original fictional example; no audio or seminar slides.
+
 Edmonds–Karp finds shortest augmenting paths by breadth-first search in the residual network. Reverse arcs let the algorithm undo earlier routing choices. Once the sink is unreachable, the vertices still reachable from the source define one minimum cut. A test includes a case where a reverse arc is essential.
 
 ```mermaid

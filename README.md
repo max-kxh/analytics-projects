@@ -10,6 +10,7 @@ Learning projects in economics, operations research, and data analysis. Portfoli
 | Macro cycle in Python | How do quarterly inflation measures differ, and how does unemployment move with the output gap in a synthetic example? | `python3 macro_cycle_demo.py` |
 | [Maximum flow in logistics](max-flow-logistics/) | Where does a distribution network bottleneck? | See project README. |
 | [NFL-style score analysis with pandas](nfl-score-analysis/) | How do data cleaning and ties affect descriptive score summaries? | See project README. |
+| [Euro Area Macro Monitor](euro-area-macro-monitor/) | How did the ECB deposit rate and euro-area inflation move since 2021? | See project README. |
 
 ## Reproducibility
 
