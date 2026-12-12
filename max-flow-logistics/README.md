@@ -25,4 +25,4 @@ python3 max_flow.py
 python3 -m unittest -v
 ```
 
-**Origin and contribution:** This standalone portfolio demo builds on Maximilian Koch's maximum-flow seminar topic in Management Science. The fictional scenario, implementation, tests and documentation were created with Codex assistance. It is not the seminar submission and does not include shared slides, teaching material or a collaborator's work. Background: Korte and Vygen, *Kombinatorische Optimierung*, 2nd German ed., 2012, §§ 8.1 and 8.3, DOI 10.1007/978-3-642-25401-7.
+**Background:** Inspired by Maximilian Koch’s Management Science seminar topic. Standalone demo with Codex assistance, not the seminar submission. Reference: Korte and Vygen, *Kombinatorische Optimierung*, 2nd German ed., 2012, §§ 8.1 and 8.3, DOI 10.1007/978-3-642-25401-7.
